@@ -77,11 +77,11 @@ In IntelliJ IDEA, create a new project:
 ### Task 1. Creating the Project Structure
 
 - Each layer is a separate package.
-- The project structure must include the following layers: web, domain, datasource, di.
+- The project structure must include the following layers: web, domain, tictactoe.datasource, tictactoe.di.
 - The web layer must contain at least the packages model, controller, mapper for interaction with the client.
 - The domain layer must include at least the packages model, service for implementing the business logic of the application.
-- The datasource layer must include at least the packages model, repository, mapper for implementing data operations (for example, working with a database).
-- The di layer defines the dependency injection configurations.
+- The tictactoe.datasource layer must include at least the packages model, repository, mapper for implementing data operations (for example, working with a database).
+- The tictactoe.di layer defines the dependency injection configurations.
 
 ### Task 2. Implementing the Domain Layer
 
@@ -98,7 +98,7 @@ In IntelliJ IDEA, create a new project:
 - Implement a storage class to store current games.
 - Use thread-safe collections for data storage.
 - Describe the models of the game board and the current game.
-- Implement domain<->datasource mappers.
+- Implement domain<->tictactoe.datasource mappers.
 - Implement a repository for working with the storage class; it must have the following methods:
   - A method to save the current game.
   - A method to get the current game.
